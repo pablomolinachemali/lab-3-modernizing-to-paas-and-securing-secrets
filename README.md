@@ -1,5 +1,8 @@
 # Lab 03 · Modernizing the database tier and securing secrets in Azure
 
+### Watch me build this lab!
+🎬 [Watch the video walkthrough on Loom](https://www.loom.com/share/2f0bb075edff4ade8725f223c7d91e56)
+
 **Portfolio write-up by Pablo Molina Chemali** | Based on *Modernizing to PaaS & Securing Secrets*.
 
 In Lab 02, a private Ubuntu VM represented the database tier. In Lab 03, I focused on two questions: Who maintains the database host? How should the web server obtain a credential? The design keeps the web VM, replaces the database VM with Azure SQL Database, and gives the web VM an identity that can read a password from Azure Key Vault.
